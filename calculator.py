@@ -57,12 +57,12 @@ def clear():
 # ---------- GUI ----------
 
 root = tk.Tk()
-root.title("Data Science Calculator")
+root.title("Calculator")
 root.geometry("420x400")
 root.resizable(False, False)
 
 title = tk.Label(
-    root, text="📊 Data Science Calculator",
+    root, text="📊 Calculator",
     font=("Arial", 16, "bold")
 )
 title.pack(pady=10)
