@@ -1,21 +1,24 @@
 # 🧮 GUI Calculator using Python
 
-A fully functional **Graphical User Interface (GUI) Calculator** built using Python and Tkinter.  
-This project performs basic arithmetic operations and mimics a real calculator.
+A GUI-based calculator built using Python that performs **data science and statistical calculations** on numerical datasets.
+
+Unlike a basic calculator, this application focuses on **mean, median, mode, variance, and standard deviation**, commonly used in data analysis.
 
 ---
 
 ## 🚀 Features
-- Interactive GUI
-- Addition, Subtraction, Multiplication, Division
-- Clear (C) button
-- Error handling for invalid inputs
-- User-friendly layout
+- Graphical calculator interface
+- Mean, Median, Mode calculation
+- Variance and Standard Deviation
+- Error handling for invalid input
+- Uses data science libraries internally
 
 ---
 
 ## 🛠️ Technologies Used
 - Python 3
-- Tkinter (Python GUI library)
+- Tkinter (GUI)
+- NumPy
+- Pandas
 
 ---
